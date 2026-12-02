@@ -1,0 +1,15 @@
+{
+  "name": "firefox-theme-template",
+  "version": "1.0.0",
+  "description": "A template for building Firefox theme extensions",
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "build": "bash scripts/build.sh",
+    "lint": "npx web-ext lint --source-dir src",
+    "start": "npx web-ext run --source-dir src"
+  },
+  "devDependencies": {
+    "web-ext": "^7.11.0"
+  },
+  "license": "MIT"
+}
