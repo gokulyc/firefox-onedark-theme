@@ -7,7 +7,7 @@
     "setup": "node scripts/setup.js",
     "build": "bash scripts/build.sh",
     "lint": "npx web-ext lint --source-dir src",
-    "start": "npx web-ext run --source-dir src"
+    "start": "npx web-ext run --source-dir src --firefox=\"${FIREFOX:-firedragon}\""
   },
   "devDependencies": {
     "vite-plus": "1.8.0",

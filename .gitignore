@@ -12,3 +12,6 @@ Thumbs.db
 .idea/
 *.swp
 node_modules/
+
+# Local notes
+README.local.md

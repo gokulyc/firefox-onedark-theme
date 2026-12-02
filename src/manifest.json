@@ -1,20 +1,61 @@
 {
   "manifest_version": 2,
   "name": "OneDark",
-  "short_name": "MyTheme",
-  "version": "2.0",
-  "description": "Vibe coded OneDark theme",
+  "short_name": "OneDark",
+  "version": "2.1",
+  "description": "One Dark theme for Firefox and FireDragon",
   "author": "Gokul Y",
   "homepage_url": "https://gokulyc.in",
-  "permissions": ["theme"],
-  "background": {
-    "scripts": ["background.js"],
-    "persistent": false
-  },
   "icons": {
-    "48": "icons/icon-48.png",
-    "96": "icons/icon-96.png",
-    "128": "icons/icon-128.png"
+    "48": "icons/icon.svg",
+    "96": "icons/icon.svg",
+    "128": "icons/icon.svg"
+  },
+  "theme": {
+    "colors": {
+      "frame": "#21252b",
+      "frame_inactive": "#1e2227",
+      "tab_background_text": "#abb2bf",
+      "tab_text": "#abb2bf",
+      "tab_selected": "#282c34",
+      "tab_line": "#61afef",
+      "tab_loading": "#61afef",
+      "toolbar": "#282c34",
+      "toolbar_text": "#abb2bf",
+      "bookmark_text": "#abb2bf",
+      "icons": "#abb2bf",
+      "icons_attention": "#e5c07b",
+      "button_background_hover": "#3e4451",
+      "button_background_active": "#4b5263",
+      "toolbar_field": "#1d1f23",
+      "toolbar_field_text": "#abb2bf",
+      "toolbar_field_border": "#181a1f",
+      "toolbar_field_focus": "#1d1f23",
+      "toolbar_field_text_focus": "#abb2bf",
+      "toolbar_field_border_focus": "#61afef",
+      "toolbar_field_highlight": "#3e4451",
+      "toolbar_field_highlight_text": "#abb2bf",
+      "toolbar_top_separator": "#181a1f",
+      "toolbar_bottom_separator": "#181a1f",
+      "toolbar_vertical_separator": "#3e4451",
+      "popup": "#21252b",
+      "popup_text": "#abb2bf",
+      "popup_border": "#181a1f",
+      "popup_highlight": "#3e4451",
+      "popup_highlight_text": "#abb2bf",
+      "sidebar": "#21252b",
+      "sidebar_text": "#abb2bf",
+      "sidebar_border": "#181a1f",
+      "sidebar_highlight": "#3e4451",
+      "sidebar_highlight_text": "#abb2bf",
+      "ntp_background": "#282c34",
+      "ntp_card_background": "#21252b",
+      "ntp_text": "#abb2bf"
+    },
+    "properties": {
+      "color_scheme": "dark",
+      "content_color_scheme": "dark"
+    }
   },
   "browser_specific_settings": {
     "gecko": {

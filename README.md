@@ -26,9 +26,13 @@ The packaged `.xpi` will be in `dist/`.
 ## Customize
 
 1. Edit `src/manifest.json` (name, version, id).
-2. Replace `src/images/theme_frame.png` with your own background.
-3. Tweak colors in `src/background.js`.
-4. Rebuild with `npm run build`.
+2. Tweak colors in the `theme` block of `src/manifest.json`.
+3. Rebuild with `npm run build`.
+
+## Run in a browser
+
+`npm start` (or `vp run start`) launches FireDragon with the theme loaded.
+Use another Firefox build with `FIREFOX=firefox npm start` (any binary name or path).
 
 See [docs/CUSTOMIZATION.md](docs/CUSTOMIZATION.md).
 
@@ -58,3 +62,7 @@ docs/           documentation
 ## License
 
 MIT
+
+## Credits
+
+Extension icon: [Lucide](https://lucide.dev) `moon`, ISC License.
